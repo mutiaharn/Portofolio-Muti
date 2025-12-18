@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg: #0b1226;
+  --muted: #94a3b8;
+}
+
+html, body, #__next{
+  height:100%;
+  background: linear-gradient(180deg, #0b1226 0%, #071029 100%);
+}
+
+/* Glassmorphism card */
+.card-glass{
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  backdrop-filter: blur(8px);
+}
+
+/* Utility for pink accent */
+.text-pink-acc{ color: var(--pink, #ff6fa3) }
+.shadow-soft{ box-shadow: 0 6px 24px rgba(2,6,23,0.6) }
+
+/* Responsive tweaks */
+@media (min-width: 768px){
+  .container { max-width: 768px; }
+}
+@media (min-width: 1024px){
+  .container { max-width: 1024px; }
+}
